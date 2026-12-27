@@ -8,6 +8,7 @@
 
 > 같은 방식의 **전자공시(OpenDART) 원격 MCP 서버**는 [`dart/`](dart/README.md),
 > **부동산(공시지가·실거래가·토지이용계획 등) 원격 MCP 서버**는 [`realestate/`](realestate/README.md) 폴더에 있습니다.
+> 두 서버를 **홈서버(Windows)** 에 두고 내 PC에서만 쓰려면 [`homeserver/`](homeserver/README.md) 를 참고하세요.
 
 ---
 
